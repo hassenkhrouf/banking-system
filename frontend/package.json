@@ -29,7 +29,7 @@
     "@angular/core": "^21.2.17",
     "@angular/forms": "^21.2.17",
     "@angular/platform-browser": "^21.2.17",
-    "@angular/router": "^21.2.17",
+    "@angular/router": "^21.2.25",
     "aos": "^2.3.4",
     "gsap": "^3.15.0",
     "rxjs": "~7.8.0",
